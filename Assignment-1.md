@@ -13,7 +13,7 @@ You are required to develop a small system using MAVEN and Java programming lang
 
 ## SUBMISSION:
 
-This assignment must be submitted to your GitHub repository by using the following format: `MatricNumber-STIW3054-A172` (**Example: 123456-STIW3054-A172**). The submission must follow the guideline below:
+This assignment must be submitted to your GitHub repository by using the following format: `MatricNumber-STIW3054-A172-A1` (**Example: 123456-STIW3054-A172-A1**). The submission must follow the guideline below:
 
 1.	All source codes must be uploaded to your GitHub repository.
 2.	The result/output must be displayed at your GitHub wiki.
