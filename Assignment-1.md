@@ -1,4 +1,4 @@
-# << Guideline for Individual Assignment #1 (10%) >> 
+# Guideline for Individual Assignment #1 (10%)
 ## `Due Date: 18th Mac 2018`
 
 ## INSTRUCTIONS:
