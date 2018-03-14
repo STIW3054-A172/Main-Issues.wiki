@@ -5,15 +5,20 @@
 
 You are required to develop a small system using Maven, Apache Storm and Java programming language. The system should be able to:
 
-1.	Read the data from a MS Excel file. The test_file can be downloaded from https://github.com/socuum/STIX3912/blob/master/A162/A162-STIX3912-Practicum-StudentSupervisorList-24Mei2017.docx. (Please convert manually from MS Word to MS Excel)
+1.	Read the data from a MS Excel file. The test_file can be downloaded from https://github.com/socuum/STIX3912/blob/master/A162/A162-STIX3912-Practicum-StudentSupervisorList-24Mei2017.docx  
+(Please convert manually from MS Word to MS Excel)
 
-1.	Count the number of words and characters.
+2.	Count the number of words and characters.
 
-2.	Display the statistics of the words and characters.
+3.	Display the statistics of the words and characters.
 
-3.	Convert/write the data and statistics to a new Markdown file. 
+4.	Display the time (in seconds) after completing the execution.
 
-4.	Upload the new Markdown file to your GitHub wiki.
+5.	Convert/write the data and statistics to a new Markdown file. 
+
+6.	Upload the new Markdown file to your GitHub wiki.
+
+7.	Display the time (in seconds) after uploading the file.
 
 
 ## SUBMISSION:
